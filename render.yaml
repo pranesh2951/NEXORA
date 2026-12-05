@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: nexora-commerce-web
+    runtime: static
+    buildCommand: npm install && npm run build
+    staticPublishPath: dist
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    envVars:
+      - key: VITE_ENABLE_DEMO_ADAPTER
+        value: "false"
+      - key: VITE_API_BASE_URL
+        value: https://nexora-simulation-backend.onrender.com/api/v1
