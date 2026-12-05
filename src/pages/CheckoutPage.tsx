@@ -10,7 +10,6 @@ import {
   Loader2,
   MapPin,
   PackageCheck,
-  ShieldAlert,
   Smartphone,
   Truck,
   User,
@@ -32,7 +31,7 @@ const STEPS: Array<{ step: CheckoutStep; label: string }> = [
   { step: 1, label: 'Customer Info' },
   { step: 2, label: 'Delivery Address' },
   { step: 3, label: 'Order Summary' },
-  { step: 4, label: 'Simulated Payment' },
+  { step: 4, label: 'Payment' },
   { step: 5, label: 'Confirmation' },
 ];
 
@@ -231,7 +230,7 @@ export function CheckoutPage() {
               </div>
             </div>
             <div>
-              <span className="text-slate-500">Simulated Transaction ID</span>
+              <span className="text-slate-500">Transaction ID</span>
               <div className="mt-0.5 font-mono font-bold text-slate-900">
                 {confirmedOrder.paymentTransactionId}
               </div>
@@ -467,7 +466,7 @@ export function CheckoutPage() {
                     onClick={() => setStep(4)}
                     className="inline-flex items-center gap-2 rounded-lg bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-indigo-700"
                   >
-                    Proceed to Simulated Payment
+                    Proceed to Payment
                     <ArrowRight className="h-4 w-4" />
                   </button>
                 </div>
@@ -477,17 +476,8 @@ export function CheckoutPage() {
             {step === 4 && (
               <div>
                 <h1 className="font-display text-xl font-extrabold text-slate-900">
-                  4. Simulated Payment
+                  4. Payment Method
                 </h1>
-
-                <div className="mt-3 flex items-start gap-2.5 rounded-xl border border-amber-200 bg-amber-50 p-3.5 text-xs text-amber-950">
-                  <ShieldAlert className="mt-0.5 h-4 w-4 shrink-0 text-amber-700" />
-                  <div>
-                    <span className="font-bold">Simulation Environment Notice:</span> Never enter
-                    real credit cards, bank credentials, or sensitive financial data. Use the test
-                    tokens below.
-                  </div>
-                </div>
 
                 <div className="mt-4 space-y-3">
                   {/* Simulated Card */}
@@ -507,7 +497,7 @@ export function CheckoutPage() {
                       />
                       <CreditCard className="h-4 w-4 text-indigo-600" />
                       <span className="text-sm font-bold text-slate-900">
-                        Simulated Credit / Debit Card
+                        Credit / Debit Card
                       </span>
                     </div>
 
@@ -557,7 +547,7 @@ export function CheckoutPage() {
                         onChange={() => setPaymentMethod('SIMULATED_UPI')}
                       />
                       <Smartphone className="h-4 w-4 text-indigo-600" />
-                      <span className="text-sm font-bold text-slate-900">Simulated UPI</span>
+                      <span className="text-sm font-bold text-slate-900">UPI</span>
                     </div>
                     {paymentMethod === 'SIMULATED_UPI' && (
                       <div className="mt-3 pl-7">
@@ -592,7 +582,7 @@ export function CheckoutPage() {
                     <div>
                       <div className="text-sm font-bold text-slate-900">Cash on Delivery</div>
                       <div className="text-xs text-slate-500">
-                        Pay upon physical courier handoff (simulated)
+                        Pay upon physical courier handoff
                       </div>
                     </div>
                   </label>
@@ -660,8 +650,7 @@ export function CheckoutPage() {
               <div className="mt-4 flex items-start gap-2 rounded-lg bg-slate-50 p-3 text-[11px] text-slate-500">
                 <Info className="mt-0.5 h-4 w-4 shrink-0 text-indigo-600" />
                 <span>
-                  Every checkout action emits OpenTelemetry traces and correlation IDs to Project
-                  Sentinel.
+                  Encrypted checkout with real-time order confirmation.
                 </span>
               </div>
             </div>

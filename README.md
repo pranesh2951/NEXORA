@@ -2,7 +2,7 @@
 
 **Tagline:** *Everything you need. Delivered intelligently.*
 
-NEXORA Commerce is the customer-facing e-commerce web application built for **Project Sentinel**'s real-world simulation environment. It provides a dense, responsive, Amazon-scale shopping experience with an original NEXORA visual identity, real microservice integration, and OpenTelemetry-compatible observability.
+NEXORA Commerce is an enterprise customer-facing e-commerce web application. It provides a dense, responsive, marketplace shopping experience with an original NEXORA visual identity, microservice integration, and OpenTelemetry-compatible observability.
 
 ## Technology Stack
 

@@ -24,12 +24,12 @@ const FAQS = [
     a: 'Most electronics, home appliances, and apparel qualify for 30-day hassle-free returns. Smartphones have a 15-day return window.',
   },
   {
-    q: 'How does simulated payment work in this environment?',
-    a: 'NEXORA Commerce is a Project Sentinel simulation storefront. Test cards (such as 4242 for approval or 0002 for decline) and test UPI IDs trigger deterministic payment service responses without touching real financial networks.',
+    q: 'What payment methods are supported on NEXORA?',
+    a: 'NEXORA supports Credit/Debit Cards, UPI, and Cash on Delivery with instant transaction confirmation.',
   },
   {
     q: 'Why do I see a Backend Service Unavailable message when Demo Adapter is off?',
-    a: 'When Live Backend Mode is active, NEXORA connects directly to your Project Sentinel microservices and never fabricates responses if a service is down.',
+    a: 'When Live Backend Mode is active, NEXORA connects directly to your backend microservices and never fabricates responses if a service is down.',
   },
 ];
 

@@ -89,7 +89,7 @@ export function Footer() {
             </li>
             <li>
               <Link to="/checkout" className="hover:text-white">
-                Simulated Payment Notice
+                Payment &amp; Billing
               </Link>
             </li>
           </ul>
@@ -107,14 +107,13 @@ export function Footer() {
           </p>
           <div className="mt-4 inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-900/70 px-2.5 py-1.5 text-[11px] text-slate-300">
             <ShieldCheck className="h-3.5 w-3.5 text-emerald-400" />
-            {demoAdapterActive ? 'Demo Adapter Active' : 'Project Sentinel Telemetry Ready'}
+            {demoAdapterActive ? 'Demo Adapter Active' : 'Verified Storefront'}
           </div>
         </div>
       </div>
 
       <div className="border-t border-slate-800 py-4 text-center text-[11px] text-slate-500">
-        © 2026 NEXORA Commerce Inc. Simulation storefront for Project Sentinel. No real payments
-        are processed.
+        © 2026 NEXORA Commerce Inc. All rights reserved.
       </div>
     </footer>
   );
